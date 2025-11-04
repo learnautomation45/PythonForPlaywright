@@ -1,0 +1,33 @@
+1.Arithmetic            6.Shift
+
+2.Comparision           7.Assignment
+
+3.Logical               8.Ternary
+
+4.Equality              9.Membership
+
+5.Bitwise              10.Identity
+
+
+1. Arithmetic
+    > Addition(+)
+    > Subtraction(-)
+    > Multiplication(*)
+    > Division(/)
+    > Modulus(%)
+    > Exponential(**)
+    > Floor Division(//)
+
+2. Comparision
+    > Greater Than(>)
+    > Greater Than or equal to(>=)
+    > Less Than(<)
+    > Less Than or equal to(<=)
+
+
+
+
+
+
+
+
